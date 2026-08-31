@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shrestha Clothing — Elegant Fashion, Made for You</title>
+<meta name="description" content="Shrestha Clothing — a premium local women's fashion store. Explore our curated collection of dresses, tops, kurtis and sarees.">
+
+<!-- Fonts: Cormorant Garamond (display) + Jost (body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =====================================================
+     HEADER / NAVIGATION
+===================================================== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+
+    <!-- Logo / Store name -->
+    <a href="#home" class="brand" aria-label="Shrestha Clothing — Home">
+      <!-- REPLACE: swap images/logo.png with your own logo file if needed -->
+      <img src="images/logo.png" alt="Shrestha Clothing logo" class="brand-mark">
+      <span class="brand-text">
+        <span class="brand-name">Shrestha</span>
+        <span class="brand-sub">Clothing</span>
+      </span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#collection" class="nav-link">Collection</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#location" class="nav-link">Store Location</a></li>
+      </ul>
+    </nav>
+
+    <!-- Mobile menu toggle -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile nav drawer -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <ul>
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#collection" class="nav-link">Collection</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+      <li><a href="#location" class="nav-link">Store Location</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="home">
+
+  <!-- =====================================================
+       HERO SECTION
+  ===================================================== -->
+  <section class="hero">
+    <div class="hero-media">
+      <!-- REPLACE: images/hero.jpg with your own wide storefront/lookbook photo -->
+      <img src="images/hero.jpg" alt="Shrestha Clothing store interior with a curated rack of women's kurtis, dresses and tops" class="hero-img">
+    </div>
+
+    <div class="hero-panel">
+      <p class="eyebrow">Est. in Nepal · Women's Fashion</p>
+      <h1 class="hero-title">Elegant Fashion,<br>Made for You</h1>
+      <p class="hero-desc">
+        Discover a thoughtfully curated collection of dresses, tops, kurtis and
+        sarees — designed for the woman who values quiet elegance over
+        fleeting trends. Every piece is chosen to feel as good as it looks.
+      </p>
+      <a href="#collection" class="btn btn-primary">Explore Collection</a>
+
+      <div class="hero-divider" aria-hidden="true">
+        <svg viewBox="0 0 240 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 12 H90" stroke="currentColor" stroke-width="1"/>
+          <path d="M150 12 H240" stroke="currentColor" stroke-width="1"/>
+          <path d="M120 4 L108 12 L120 20 L132 12 Z" fill="currentColor"/>
+          <circle cx="97" cy="12" r="2" fill="currentColor"/>
+          <circle cx="143" cy="12" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CLOTHING DISPLAY / COLLECTION
+  ===================================================== -->
+  <section class="collection" id="collection">
+    <div class="section-head">
+      <p class="eyebrow center">The Collection</p>
+      <h2 class="section-title">Our Latest Arrivals</h2>
+      <div class="title-divider" aria-hidden="true">
+        <svg viewBox="0 0 240 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 12 H90" stroke="currentColor" stroke-width="1"/>
+          <path d="M150 12 H240" stroke="currentColor" stroke-width="1"/>
+          <path d="M120 4 L108 12 L120 20 L132 12 Z" fill="currentColor"/>
+          <circle cx="97" cy="12" r="2" fill="currentColor"/>
+          <circle cx="143" cy="12" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+      <p class="section-desc">
+        Browse our catalogue below and filter by category. Visit us in-store
+        to try on your favourite pieces and get styling advice from our team.
+      </p>
+    </div>
+
+    <!-- Category filter -->
+    <div class="filter-bar" role="tablist" aria-label="Filter clothing by category">
+      <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter-btn" data-filter="dresses" role="tab" aria-selected="false">Dresses</button>
+      <button class="filter-btn" data-filter="tops" role="tab" aria-selected="false">Tops</button>
+      <button class="filter-btn" data-filter="kurtis" role="tab" aria-selected="false">Kurtis</button>
+      <button class="filter-btn" data-filter="sarees" role="tab" aria-selected="false">Sarees</button>
+      <button class="filter-btn" data-filter="other" role="tab" aria-selected="false">Other</button>
+    </div>
+
+    <!-- Product grid -->
+    <!-- REPLACE: product images, names, descriptions and prices below with your real items -->
+    <div class="product-grid" id="productGrid">
+
+      <article class="product-card" data-category="dresses">
+        <div class="product-media">
+          <img src="images/dress-1.jpg" alt="Floral midi dress" loading="lazy">
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Floral Midi Dress</h3>
+          <p class="product-desc">Lightweight cotton-blend, flattering A-line cut.</p>
+          <div class="product-footer">
+            <span class="product-price">Rs. 2,450</span>
+            <button class="btn btn-outline btn-sm">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="tops">
+        <div class="product-media">
+          <img src="images/dress-2.jpg" alt="Muted pink blouse" loading="lazy">
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Blush Silk Blouse</h3>
+          <p class="product-desc">Soft drape silk-blend top with tie neck detail.</p>
+          <div class="product-footer">
+            <span class="product-price">Rs. 1,850</span>
+            <button class="btn btn-outline btn-sm">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="kurtis">
+        <div class="product-media">
+          <img src="images/dress-3.jpg" alt="Embroidered kurti" loading="lazy">
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Embroidered Kurti</h3>
+          <p class="product-desc">Hand-embroidered neckline, breathable cotton.</p>
+          <div class="product-footer">
+            <span class="product-price">Rs. 2,100</span>
+            <button class="btn btn-outline btn-sm">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="sarees">
+        <div class="product-media">
+          <img src="images/dress-4.jpg" alt="Classic silk saree" loading="lazy">
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Classic Silk Saree</h3>
+          <p class="product-desc">Traditional weave with a delicate golden border.</p>
+          <div class="product-footer">
+            <span class="product-price">Rs. 6,900</span>
+            <button class="btn btn-outline btn-sm">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="dresses">
+        <div class="product-media">
+          <img src="images/dress-5.jpg" alt="Evening wrap dress" loading="lazy">
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Evening Wrap Dress</h3>
+          <p class="product-desc">Fitted waist, flowing hem, perfect for evenings out.</p>
+          <div class="product-footer">
+            <span class="product-price">Rs. 3,200</span>
+            <button class="btn btn-outline btn-sm">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="tops">
+        <div class="product-media">
+          <img src="images/dress-6.jpg" alt="Linen tunic top" loading="lazy">
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Linen Tunic Top</h3>
+          <p class="product-desc">Relaxed fit linen top, breathable for everyday wear.</p>
+          <div class="product-footer">
+            <span class="product-price">Rs. 1,600</span>
+            <button class="btn btn-outline btn-sm">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="kurtis">
+        <div class="product-media">
+          <img src="images/dress-7.jpg" alt="Printed cotton kurti" loading="lazy">
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Printed Cotton Kurti</h3>
+          <p class="product-desc">Block-printed pattern, side slits, side pockets.</p>
+          <div class="product-footer">
+            <span class="product-price">Rs. 1,950</span>
+            <button class="btn btn-outline btn-sm">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="other">
+        <div class="product-media">
+          <img src="images/dress-8.jpg" alt="Wool blend shawl" loading="lazy">
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Wool Blend Shawl</h3>
+          <p class="product-desc">Soft handwoven shawl, ideal for cooler evenings.</p>
+          <div class="product-footer">
+            <span class="product-price">Rs. 2,300</span>
+            <button class="btn btn-outline btn-sm">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ADD MORE PRODUCT CARDS HERE — copy an <article class="product-card"> block above -->
+
+    </div>
+
+    <p class="no-results" id="noResults" hidden>No items found in this category yet — please check back soon.</p>
+  </section>
+
+  <!-- =====================================================
+       STORE LOCATION / MAP SECTION
+  ===================================================== -->
+  <section class="visit" id="location">
+    <div class="visit-info">
+      <p class="eyebrow">Find Us</p>
+      <h2 class="section-title">Visit Our Store</h2>
+      <div class="title-divider" aria-hidden="true">
+        <svg viewBox="0 0 240 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 12 H90" stroke="currentColor" stroke-width="1"/>
+          <path d="M150 12 H240" stroke="currentColor" stroke-width="1"/>
+          <path d="M120 4 L108 12 L120 20 L132 12 Z" fill="currentColor"/>
+          <circle cx="97" cy="12" r="2" fill="currentColor"/>
+          <circle cx="143" cy="12" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+      <p class="visit-text">
+        We'd love to welcome you in person — feel the fabrics, try on your
+        favourite pieces, and get one-on-one styling advice from our team.
+      </p>
+
+      <!-- REPLACE: with your real store address -->
+      <address class="visit-address">
+        Shrestha Clothing<br>
+        Store Address, Nepal
+      </address>
+
+      <a
+        href="https://maps.app.goo.gl/noLiGcF7hUra6Xjd8"
+        class="btn btn-outline"
+        target="_blank"
+        rel="noopener"
+      >Get Directions</a>
+    </div>
+
+    <div class="visit-map">
+      <!-- REPLACE: YOUR_GOOGLE_MAPS_EMBED_URL with your real Google Maps embed link -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3059.4919020690445!2d85.40714087471494!3d27.67501602691807!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1a90f3fe73bd%3A0x6717557a3e66a878!2sSallaghari%20Shopping%20Complex!5e1!3m2!1sen!2snp!4v1787840042011!5m2!1sen!2snp"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        title="Shrestha Clothing store location map">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CONTACT INFORMATION
+  ===================================================== -->
+  <section class="contact" id="contact">
+    <div class="section-head">
+      <p class="eyebrow center">Get In Touch</p>
+      <h2 class="section-title">Contact Us</h2>
+      <div class="title-divider" aria-hidden="true">
+        <svg viewBox="0 0 240 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 12 H90" stroke="currentColor" stroke-width="1"/>
+          <path d="M150 12 H240" stroke="currentColor" stroke-width="1"/>
+          <path d="M120 4 L108 12 L120 20 L132 12 Z" fill="currentColor"/>
+          <circle cx="97" cy="12" r="2" fill="currentColor"/>
+          <circle cx="143" cy="12" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- REPLACE: owner name, phone, email, address and hours below -->
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span class="contact-label">Owner</span>
+        <p class="contact-value">Usha Shrestha</p>
+      </div>
+      <div class="contact-card">
+        <span class="contact-label">Phone</span>
+        <p class="contact-value"><a href="tel:+9779841884831">+977-9841884831</a></p>
+      </div>
+      <div class="contact-card">
+        <span class="contact-label">Email</span>
+        <p class="contact-value"><a href="mailto:example@email.com">example@email.com</a></p>
+      </div>
+      <div class="contact-card">
+        <span class="contact-label">Address</span>
+        <p class="contact-value">Sallaghari, Bhaktapur</p>
+      </div>
+      <div class="contact-card">
+        <span class="contact-label">Opening Hours</span>
+        <p class="contact-value">Sun – Fri: 10:00 AM – 7:00 PM</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Shrestha Clothing logo" class="footer-logo">
+      <span class="footer-name">Shrestha Clothing</span>
+    </div>
+
+    <p class="footer-copy">&copy; <span id="year"></span> Shrestha Clothing. All rights reserved.</p>
+
+    <!-- REPLACE: phone number and social links -->
+    <div class="footer-contact">
+      <a href="tel:+9779841884831">+977-9841884831</a>
+    </div>
+
+    <div class="footer-social">
+      <!-- REPLACE: href values with your real Instagram / Facebook links -->
+      <a href="https://instagram.com/YOUR_HANDLE" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+      <a href="https://facebook.com/YOUR_PAGE" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

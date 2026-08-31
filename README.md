@@ -1,0 +1,1 @@
+This is a frontend based static website made for a clothing store.
